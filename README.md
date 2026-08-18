@@ -1,10 +1,12 @@
+
+
 # Systemic Banking Crises Database
 
 This project provides a standalone script in Stata to download the original [Laeven and Valencia (2020)](https://link.springer.com/article/10.1057/s41308-020-00107-3) Systemic Banking Crises Database from the [IMF Working Paper](https://www.imf.org/en/Publications/WP/Issues/2018/09/14/Systemic-Banking-Crises-Revisited-46232) Page. It computes the provided [Excel Spreadsheet](https://www.imf.org/~/media/Files/Publications/WP/2018/datasets/wp18206.ashx) such that it creates a _spell_ dataset (in .dta format) with an entry for each country experiencing a systemic banking crisis, the outcome of the crisis and flags for whether there are multiple crises other than the mentioned one (currency, sovereign debt, and sovereign debt restructuring).
 
 **UPDATED VERSION** We complement the [Laeven and Valencia (2020)](https://link.springer.com/article/10.1057/s41308-020-00107-3) Systemic Banking Crises Database with the  Behavioral Finance and Financial Stability Project's (BFFS) [Historical Database of Banking and Systemic Crises](https://www.hbs.edu/behavioral-finance-and-financial-stability/data/Pages/default.aspx). This is based starting from the data in [Reinhart and Rogoff (2009)](https://scholar.harvard.edu/rogoff/time-different%E2%80%94data-files).
 
-To uniquely identify countries, it consider the `ISO-1366-1` Numeric code format, in a way that it allows to link the dataset to other sources. In `Stata`, this is straightforward through the user-written command `kountry` in [Raciborski (2008)](https://journals.sagepub.com/doi/10.1177/1536867X0800800305).
+To uniquely identify countries, it consider the `ISO 3166-1` Numeric code format, in a way that it allows to link the dataset to other sources. In `Stata`, this is straightforward through the user-written command `kountry` in [Raciborski (2008)](https://journals.sagepub.com/doi/10.1177/1536867X0800800305).
 
 ## Methodology and Definition
 
